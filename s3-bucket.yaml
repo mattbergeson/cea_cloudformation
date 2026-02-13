@@ -1,0 +1,11 @@
+# CloudFormationTemplateVersion template for S3 bucket
+# Description
+
+AWSTemplateFormatVersion: '2010-09-09'
+Description: 'Cloudformation template for S3 bucket'
+Resources:
+  S3Bucket:
+    Type: 'AWS::S3::Bucket'
+    Properties:
+      BucketName: 'berg-s3-bucket-yaml'
+      
